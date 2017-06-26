@@ -11,16 +11,19 @@
 > 4.支持批量更新：batchUpdateByPrimaryKey, batchUpdateByPrimaryKeySelective;
 
 <table> 新增以下配置：
-  `
-           enableSelectPaginationByExample="true"
-           enableInsertOrUpdateBySelective="true"
-           enableBatchInsert="true"
-           enableBatchUpdateByPrimaryKey="true"
-           enableBatchUpdateByPrimaryKeySelective="true"
-`
+***
+> enableSelectPaginationByExample="true"
+
+> enableInsertOrUpdateBySelective="true"
+
+> enableBatchInsert="true"
+
+> enableBatchUpdateByPrimaryKey="true"
+
+> enableBatchUpdateByPrimaryKeySelective="true"
 
 shell脚本：
-`
+***
 #!/bin/bash
 echo 'generate start-------------->>>>>'
 
@@ -28,5 +31,4 @@ java  -classpath src/mybatis-generator/mysql-connector-java-5.1.30.jar:src/mybat
 
 echo " "
 echo "========================finish=========================="
-`
 
