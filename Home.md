@@ -10,7 +10,7 @@
 
 > 4.支持批量更新：batchUpdateByPrimaryKey, batchUpdateByPrimaryKeySelective;
 
-### <table> 新增以下配置：（分别对应上述功能）
+### table标签新增以下配置：（分别对应上述功能）
 
 > enableSelectPaginationByExample="true"
 
