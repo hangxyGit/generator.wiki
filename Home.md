@@ -11,17 +11,14 @@
 > 4.支持批量更新：batchUpdateByPrimaryKey, batchUpdateByPrimaryKeySelective;
 
 <table> 新增以下配置：
-`
-    <table tableName="console_user" domainObjectName="ConsoleUser"
+  `
            enableSelectPaginationByExample="true"
            enableInsertOrUpdateBySelective="true"
            enableBatchInsert="true"
            enableBatchUpdateByPrimaryKey="true"
-           enableBatchUpdateByPrimaryKeySelective="true">
-      <property name="useActualColumnNames" value="true"/>
-      <generatedKey column="Id" sqlStatement="MySql" identity="true"/>
-    </table>
+           enableBatchUpdateByPrimaryKeySelective="true"
 `
+
 shell脚本：
 `
 #!/bin/bash
