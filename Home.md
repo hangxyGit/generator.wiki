@@ -1,4 +1,4 @@
-### 2017-06-22
+## 2017-06-22
 基于mybatis-generator， 扩展对MySQL支持，实现以下功能：
 
 ***
@@ -10,8 +10,8 @@
 
 > 4.支持批量更新：batchUpdateByPrimaryKey, batchUpdateByPrimaryKeySelective;
 
-<table> 新增以下配置：
-***
+### <table> 新增以下配置：
+
 > enableSelectPaginationByExample="true"
 
 > enableInsertOrUpdateBySelective="true"
@@ -22,7 +22,7 @@
 
 > enableBatchUpdateByPrimaryKeySelective="true"
 
-shell脚本：
+### shell脚本：
 ***
 #!/bin/bash
 echo 'generate start-------------->>>>>'
